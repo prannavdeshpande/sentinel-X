@@ -1,0 +1,8 @@
+name: smollm2-135m-int8
+backend: hf
+hf_id: HuggingFaceTB/SmolLM2-135M-Instruct
+dtype: float32
+device: cpu
+quantization: dynamic-int8
+max_new_tokens: 40
+notes: CPU dynamic int8 quantisation of nn.Linear layers (torch.ao). Used in E7 latency study.

@@ -1,0 +1,9 @@
+name: tiny-gpt2
+backend: hf
+hf_id: sshleifer/tiny-gpt2
+dtype: float32
+device: cpu
+attn_implementation: eager
+chat_template: false
+max_new_tokens: 8
+notes: 2-layer random-ish GPT-2 used ONLY for integration tests. Outputs are meaningless.

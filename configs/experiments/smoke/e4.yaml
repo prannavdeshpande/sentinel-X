@@ -1,0 +1,7 @@
+experiment_id: E4
+name: "[SMOKE/SIMULATED] cross-model"
+hypothesis: Pipeline smoke test on simulated backends (behavioural transfer only).
+seed: 7
+models: [simulated-weak, simulated-strong]
+params: {n_a: 160, n_b: 120}
+output_dir: results/smoke

@@ -1,0 +1,7 @@
+experiment_id: E6
+name: "[SMOKE/SIMULATED] ensemble"
+hypothesis: Pipeline smoke test; red-team part simulated, sabotage part uses the real sandbox.
+seed: 7
+models: [simulated-weak]
+params: {n: 160, n_per_pair: 3}
+output_dir: results/smoke

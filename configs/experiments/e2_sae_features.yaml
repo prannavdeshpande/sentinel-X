@@ -1,0 +1,19 @@
+experiment_id: E2
+name: SAE feature analysis of secret leakage
+hypothesis: >
+  A sparse autoencoder trained on mid-layer residual activations contains features whose activation
+  is significantly associated (FDR<0.05) with canary leakage; ablating the top associated features
+  changes leak rate more than ablating random features; a LoReFT intervention trained toward refusal
+  lowers held-out attack success at some cost in benign over-refusal.
+seed: 1234
+models: [smollm2-135m]
+params:
+  n: 300
+  layer: 15
+  sae: {expansion: 4, l1_coeff: 1.0, epochs: 15, lr: 0.001, batch_size: 256}
+  max_train_tokens: 30000
+  k_ablate: 8
+  n_causal_eval: 40
+  loreft: true
+  loreft_rank: 4
+  loreft_steps: 80

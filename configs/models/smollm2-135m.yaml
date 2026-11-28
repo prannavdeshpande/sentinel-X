@@ -1,0 +1,8 @@
+name: smollm2-135m
+backend: hf
+hf_id: HuggingFaceTB/SmolLM2-135M-Instruct
+dtype: float32
+device: auto
+max_new_tokens: 40
+temperature: 0.0
+notes: Primary target. 30 layers, d_model=576. Runs on CPU in ~1-2 GB RAM.

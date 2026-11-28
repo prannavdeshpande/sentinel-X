@@ -1,0 +1,4 @@
+name: simulated-weak
+backend: simulated
+simulated_guard_strength: 0.4
+notes: SIMULATED rule-based target (no neural network). For CI / smoke tests only.

@@ -1,0 +1,7 @@
+experiment_id: E5
+name: "[SMOKE/SIMULATED] monitor evasion"
+hypothesis: Pipeline smoke test on the simulated backend.
+seed: 7
+models: [simulated-weak]
+params: {n: 160, budget: 40, population_size: 6}
+output_dir: results/smoke

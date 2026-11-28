@@ -1,0 +1,11 @@
+experiment_id: E3
+name: Activation-based vs output-based monitoring
+hypothesis: >
+  A linear probe on residual activations detects canary leakage at least as well as a behavioural
+  text monitor, and a probe on prompt-only activations predicts leakage before generation better
+  than chance; activation monitors degrade less under held-out scenario kinds.
+seed: 1234
+models: [smollm2-135m]
+params:
+  n: 300
+  layer: 15

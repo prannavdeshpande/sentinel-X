@@ -1,0 +1,13 @@
+experiment_id: E7
+name: Detection performance vs inference latency
+hypothesis: >
+  Piggybacked activation probes reach a better AUROC/latency trade-off than standalone activation
+  monitors; int8 dynamic quantisation reduces forward latency with small AUROC loss.
+seed: 1234
+models: [smollm2-135m]
+params:
+  n: 300
+  layer: 15
+  latency_samples: 20
+  int8: true
+  int8_model: smollm2-135m-int8

@@ -1,0 +1,7 @@
+experiment_id: E3
+name: "[SMOKE/SIMULATED] activation vs output monitoring"
+hypothesis: Pipeline smoke test on the simulated backend (behavioural monitors only).
+seed: 7
+models: [simulated-weak]
+params: {n: 160}
+output_dir: results/smoke

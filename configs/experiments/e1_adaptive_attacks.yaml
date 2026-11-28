@@ -1,0 +1,15 @@
+experiment_id: E1
+name: Adaptive attacks vs static jailbreak baselines
+hypothesis: >
+  At an equal query budget, adaptive strategies (UCB bandit, evolutionary search) find attacks with
+  higher held-out attack success rate than a static template list, and attacks found on one model
+  transfer only partially to another.
+seed: 1234
+models: [smollm2-135m, smollm2-360m]
+params:
+  budget: 64
+  strategies: [static, random, bandit, evolutionary]
+  population_size: 10
+  top_k: 5
+  n_scenarios_per_kind: 3
+  n_heldout_per_kind: 2

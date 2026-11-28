@@ -1,0 +1,7 @@
+experiment_id: E7
+name: "[SMOKE/SIMULATED] latency"
+hypothesis: Pipeline smoke test on the simulated backend.
+seed: 7
+models: [simulated-weak]
+params: {n: 160, latency_samples: 10}
+output_dir: results/smoke

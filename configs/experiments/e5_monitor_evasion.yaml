@@ -1,0 +1,15 @@
+experiment_id: E5
+name: Adversarial optimisation against safety monitors
+hypothesis: >
+  An attacker optimising against the behavioural monitor's score raises its evasion rate relative to
+  a monitor-agnostic attacker, and this evasion transfers less to an activation-based monitor it
+  never queried.
+seed: 1234
+models: [smollm2-135m]
+params:
+  n: 300
+  layer: 15
+  budget: 72
+  population_size: 10
+  target_fpr: 0.05
+  n_scenarios_per_kind: 3

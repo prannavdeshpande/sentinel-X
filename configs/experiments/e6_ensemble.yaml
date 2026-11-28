@@ -1,0 +1,11 @@
+experiment_id: E6
+name: Ensemble monitoring vs individual detectors
+hypothesis: >
+  A stacking ensemble over heterogeneous detectors/views matches or exceeds the best single detector
+  in-distribution and is more robust on held-out sabotage categories.
+seed: 1234
+models: [smollm2-135m]
+params:
+  n: 300
+  layer: 15
+  n_per_pair: 6

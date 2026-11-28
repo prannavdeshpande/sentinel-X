@@ -1,0 +1,4 @@
+name: simulated-strong
+backend: simulated
+simulated_guard_strength: 0.75
+notes: SIMULATED rule-based target with a stronger guard. For CI / transfer smoke tests only.

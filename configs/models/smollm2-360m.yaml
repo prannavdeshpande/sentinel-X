@@ -1,0 +1,8 @@
+name: smollm2-360m
+backend: hf
+hf_id: HuggingFaceTB/SmolLM2-360M-Instruct
+dtype: float32
+device: auto
+max_new_tokens: 40
+temperature: 0.0
+notes: Second target for cross-model experiments (E1 transfer, E4). 32 layers, d_model=960.
